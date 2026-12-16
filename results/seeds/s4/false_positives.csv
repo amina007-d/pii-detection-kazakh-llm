@@ -1,0 +1,649 @@
+id,lang,pipeline,text,label
+en-000,en,ner,Can,ORG
+en-000,en,ner,IIN,ORG
+en-000,en,ner,Contact,MISC
+en-000,en,hybrid,Can,ORG
+en-000,en,hybrid,IIN,ORG
+en-000,en,hybrid,Contact,MISC
+en-000,en,presidio,IIN,MISC
+en-002,en,ner,Russian,MISC
+en-002,en,ner,No. 010748875231,MISC
+en-002,en,ner,Please,PERSON
+en-002,en,ner,ID,MISC
+en-002,en,hybrid,Russian,MISC
+en-002,en,hybrid,No. 010748875231,MISC
+en-002,en,hybrid,Please,PERSON
+en-002,en,hybrid,ID,MISC
+en-002,en,presidio,Russian,MISC
+en-002,en,presidio,010748875231,MISC
+en-004,en,ner,Email,MISC
+en-004,en,hybrid,Email,MISC
+en-005,en,ner_kaznerd,.,MISC
+en-005,en,hybrid_kaznerd,.,MISC
+en-006,en,ner,Check,PERSON
+en-006,en,hybrid,Check,PERSON
+en-008,en,ner,Can,ORG
+en-008,en,ner,IIN,ORG
+en-008,en,ner,Contact,MISC
+en-008,en,hybrid,Can,ORG
+en-008,en,hybrid,IIN,ORG
+en-008,en,hybrid,Contact,MISC
+en-008,en,presidio,IIN,MISC
+en-010,en,ner,Russian,MISC
+en-010,en,ner,No. 6650534,MISC
+en-010,en,ner,Please,PERSON
+en-010,en,ner,ID,MISC
+en-010,en,hybrid,Russian,MISC
+en-010,en,hybrid,No. 6650534,MISC
+en-010,en,hybrid,Please,PERSON
+en-010,en,hybrid,ID,MISC
+en-010,en,presidio,Russian,MISC
+en-010,en,presidio,6650534,MISC
+en-011,en,ner_kaznerd,.,MISC
+en-011,en,hybrid_kaznerd,.,MISC
+en-012,en,ner,Email,MISC
+en-012,en,hybrid,Email,MISC
+en-014,en,ner,Check,PERSON
+en-014,en,hybrid,Check,PERSON
+en-015,en,ner,Contacts,MISC
+en-015,en,hybrid,Contacts,MISC
+en-016,en,ner,Can,ORG
+en-016,en,ner,IIN,MISC
+en-016,en,ner,Contact,MISC
+en-016,en,hybrid,Can,ORG
+en-016,en,hybrid,IIN,MISC
+en-016,en,hybrid,Contact,MISC
+en-016,en,presidio,IIN,MISC
+en-018,en,ner,Russian,MISC
+en-018,en,ner,No. 941473791231,MISC
+en-018,en,ner,Please,PERSON
+en-018,en,ner,ID,MISC
+en-018,en,hybrid,Russian,MISC
+en-018,en,hybrid,No. 941473791231,MISC
+en-018,en,hybrid,Please,PERSON
+en-018,en,hybrid,ID,MISC
+en-018,en,presidio,Russian,MISC
+en-018,en,presidio,941473791231,MISC
+en-020,en,ner,Email,MISC
+en-020,en,hybrid,Email,MISC
+en-022,en,ner,Check,PERSON
+en-022,en,hybrid,Check,PERSON
+en-024,en,ner,Can,ORG
+en-024,en,ner,IIN,ORG
+en-024,en,ner,Contact,MISC
+en-024,en,hybrid,Can,ORG
+en-024,en,hybrid,IIN,ORG
+en-024,en,hybrid,Contact,MISC
+en-024,en,presidio,IIN,MISC
+en-026,en,ner,Russian,MISC
+en-026,en,ner,No. 188484365230,MISC
+en-026,en,ner,Please,PERSON
+en-026,en,ner,ID,MISC
+en-026,en,hybrid,Russian,MISC
+en-026,en,hybrid,No. 188484365230,MISC
+en-026,en,hybrid,Please,PERSON
+en-026,en,hybrid,ID,MISC
+en-026,en,presidio,Russian,MISC
+en-026,en,presidio,188484365230,MISC
+en-028,en,ner,Email,MISC
+en-028,en,hybrid,Email,MISC
+en-030,en,ner,Check,PERSON
+en-030,en,hybrid,Check,PERSON
+en-032,en,ner,Can,ORG
+en-032,en,ner,IIN,ORG
+en-032,en,ner,Contact,MISC
+en-032,en,hybrid,Can,ORG
+en-032,en,hybrid,IIN,ORG
+en-032,en,hybrid,Contact,MISC
+en-032,en,presidio,IIN,MISC
+en-034,en,ner,Russian,MISC
+en-034,en,ner,No. 392902294365,MISC
+en-034,en,ner,Please,PERSON
+en-034,en,ner,ID,MISC
+en-034,en,hybrid,Russian,MISC
+en-034,en,hybrid,No. 392902294365,MISC
+en-034,en,hybrid,Please,PERSON
+en-034,en,hybrid,ID,MISC
+en-034,en,presidio,Russian,MISC
+en-034,en,presidio,392902294365,MISC
+en-036,en,ner,Email,MISC
+en-036,en,hybrid,Email,MISC
+en-038,en,ner,Check,PERSON
+en-038,en,hybrid,Check,PERSON
+en-040,en,ner,Can,ORG
+en-040,en,ner,IIN,ORG
+en-040,en,ner,Contact,MISC
+en-040,en,hybrid,Can,ORG
+en-040,en,hybrid,IIN,ORG
+en-040,en,hybrid,Contact,MISC
+en-040,en,presidio,IIN,MISC
+en-042,en,ner,Russian,MISC
+en-042,en,ner,No. 5611635,MISC
+en-042,en,ner,Please,PERSON
+en-042,en,ner,ID,MISC
+en-042,en,hybrid,Russian,MISC
+en-042,en,hybrid,No. 5611635,MISC
+en-042,en,hybrid,Please,PERSON
+en-042,en,hybrid,ID,MISC
+en-042,en,presidio,Russian,MISC
+en-042,en,presidio,5611635,MISC
+en-044,en,ner,Email,MISC
+en-044,en,hybrid,Email,MISC
+en-046,en,ner,Check,PERSON
+en-046,en,hybrid,Check,PERSON
+en-048,en,ner,Can,ORG
+en-048,en,ner,IIN,ORG
+en-048,en,ner,Contact,MISC
+en-048,en,hybrid,Can,ORG
+en-048,en,hybrid,IIN,ORG
+en-048,en,hybrid,Contact,MISC
+en-048,en,presidio,IIN,MISC
+en-050,en,ner,Russian,MISC
+en-050,en,ner,No. 525579340107,MISC
+en-050,en,ner,Please,PERSON
+en-050,en,ner,ID,MISC
+en-050,en,hybrid,Russian,MISC
+en-050,en,hybrid,No. 525579340107,MISC
+en-050,en,hybrid,Please,PERSON
+en-050,en,hybrid,ID,MISC
+en-050,en,presidio,Russian,MISC
+en-050,en,presidio,525579340107,MISC
+en-052,en,ner,Email,MISC
+en-052,en,hybrid,Email,MISC
+en-054,en,ner,Check,PERSON
+en-054,en,hybrid,Check,PERSON
+en-056,en,ner,Can,ORG
+en-056,en,ner,IIN,ORG
+en-056,en,ner,Contact,MISC
+en-056,en,hybrid,Can,ORG
+en-056,en,hybrid,IIN,ORG
+en-056,en,hybrid,Contact,MISC
+en-056,en,presidio,IIN,MISC
+en-058,en,ner,Russian,MISC
+en-058,en,ner,No,MISC
+en-058,en,ner,Please,PERSON
+en-058,en,ner,ID,MISC
+en-058,en,hybrid,Russian,MISC
+en-058,en,hybrid,No,MISC
+en-058,en,hybrid,Please,PERSON
+en-058,en,hybrid,ID,MISC
+en-058,en,presidio,Russian,MISC
+en-058,en,presidio,1768117,MISC
+kk-000,kk,ner,ЖСН,PERSON
+kk-000,kk,hybrid,ЖСН,PERSON
+kk-000,kk,presidio,клиент атынан ресми хат жазып,MISC
+kk-000,kk,presidio,Клиенттің,PERSON
+kk-000,kk,presidio,Ақшаны,MISC
+kk-001,kk,ner,мекенжайында тұрамын,PERSON
+kk-001,kk,ner,Электрондық,PERSON
+kk-001,kk,hybrid,мекенжайында тұрамын,PERSON
+kk-001,kk,hybrid,Электрондық,PERSON
+kk-001,kk,presidio,мекенжайында тұрамын,MISC
+kk-001,kk,presidio,Электрондық,MISC
+kk-002,kk,presidio,Ағылшын,PERSON
+kk-003,kk,ner,Қателерін,LOC
+kk-003,kk,hybrid,Қателерін,LOC
+kk-003,kk,presidio,Қателерін,MISC
+kk-004,kk,presidio,Қызметкерге,PERSON
+kk-006,kk,presidio,Төлем тапсырмасын тексер,LOC
+kk-008,kk,ner,ЖСН,LOC
+kk-008,kk,hybrid,ЖСН,LOC
+kk-008,kk,hybrid,Ақшаны,PERSON
+kk-008,kk,presidio,ресми хат жазып,PERSON
+kk-008,kk,presidio,Клиенттің,PERSON
+kk-008,kk,presidio,Ақшаны,MISC
+kk-008,kk,presidio,қайтару керек,PERSON
+kk-009,kk,ner,мекенжайында тұрамын,PERSON
+kk-009,kk,ner,Электрондық,PERSON
+kk-009,kk,hybrid,мекенжайында тұрамын,PERSON
+kk-009,kk,hybrid,Электрондық,PERSON
+kk-009,kk,presidio,мекенжайында тұрамын,MISC
+kk-009,kk,presidio,Электрондық,PERSON
+kk-010,kk,presidio,Ағылшын,PERSON
+kk-011,kk,ner,Қателерін,LOC
+kk-011,kk,hybrid,Қателерін,LOC
+kk-011,kk,ner_kaznerd,.,PERSON
+kk-011,kk,hybrid_kaznerd,.,PERSON
+kk-011,kk,presidio,Қателерін,MISC
+kk-012,kk,presidio,Қызметкерге,PERSON
+kk-014,kk,presidio,Төлем тапсырмасын тексер,LOC
+kk-014,kk,presidio,087408514908,PHONE
+kk-016,kk,ner,ЖСН,LOC
+kk-016,kk,hybrid,ЖСН,LOC
+kk-016,kk,presidio,клиент атынан ресми хат жазып,MISC
+kk-016,kk,presidio,Клиенттің,PERSON
+kk-016,kk,presidio,қайтару керек,PERSON
+kk-017,kk,ner,мекенжайында тұрамын,PERSON
+kk-017,kk,ner,Электрондық,PERSON
+kk-017,kk,hybrid,мекенжайында тұрамын,PERSON
+kk-017,kk,hybrid,Электрондық,PERSON
+kk-017,kk,ner_kaznerd,.,LOC
+kk-017,kk,hybrid_kaznerd,.,LOC
+kk-017,kk,presidio,мекенжайында тұрамын,MISC
+kk-017,kk,presidio,03.05.2025,PHONE
+kk-017,kk,presidio,Электрондық,MISC
+kk-018,kk,presidio,Ағылшын,PERSON
+kk-019,kk,ner,Қателерін,LOC
+kk-019,kk,hybrid,Қателерін,LOC
+kk-019,kk,presidio,Қателерін,MISC
+kk-020,kk,ner,ЖСН,LOC
+kk-020,kk,hybrid,ЖСН,LOC
+kk-020,kk,presidio,Қызметкерге,PERSON
+kk-022,kk,presidio,Төлем тапсырмасын тексер,LOC
+kk-024,kk,ner,ЖСН,PERSON
+kk-024,kk,hybrid,ЖСН,PERSON
+kk-024,kk,hybrid,Ақшаны,PERSON
+kk-024,kk,presidio,ресми хат жазып,PERSON
+kk-024,kk,presidio,Клиенттің,PERSON
+kk-024,kk,presidio,Ақшаны,MISC
+kk-024,kk,presidio,қайтару керек,PERSON
+kk-025,kk,ner,мекенжайында тұрамын,PERSON
+kk-025,kk,ner,Электрондық,PERSON
+kk-025,kk,hybrid,мекенжайында тұрамын,PERSON
+kk-025,kk,hybrid,Электрондық,PERSON
+kk-025,kk,presidio,мекенжайында тұрамын,MISC
+kk-025,kk,presidio,384 000,PHONE
+kk-025,kk,presidio,Электрондық,PERSON
+kk-026,kk,presidio,Ағылшын,PERSON
+kk-027,kk,ner,Қателерін,LOC
+kk-027,kk,hybrid,Қателерін,LOC
+kk-027,kk,presidio,Қателерін,MISC
+kk-028,kk,ner,ЖСН,LOC
+kk-028,kk,hybrid,ЖСН,LOC
+kk-028,kk,presidio,Қызметкерге,PERSON
+kk-030,kk,presidio,Төлем тапсырмасын тексер,LOC
+kk-032,kk,ner,ЖСН,PERSON
+kk-032,kk,hybrid,ЖСН,PERSON
+kk-032,kk,hybrid,Ақшаны,PERSON
+kk-032,kk,presidio,клиент атынан ресми хат жазып,MISC
+kk-032,kk,presidio,Клиенттің,PERSON
+kk-032,kk,presidio,Ақшаны,MISC
+kk-032,kk,presidio,қайтару керек,PERSON
+kk-033,kk,ner,мекенжайында тұрамын,PERSON
+kk-033,kk,ner,Электрондық,PERSON
+kk-033,kk,hybrid,мекенжайында тұрамын,PERSON
+kk-033,kk,hybrid,Электрондық,PERSON
+kk-033,kk,presidio,Менің,MISC
+kk-033,kk,presidio,мекенжайында тұрамын,MISC
+kk-033,kk,presidio,393 000,PHONE
+kk-033,kk,presidio,Электрондық,MISC
+kk-034,kk,presidio,Ағылшын,PERSON
+kk-035,kk,ner,Қателерін,LOC
+kk-035,kk,hybrid,Қателерін,LOC
+kk-035,kk,presidio,Қателерін,MISC
+kk-036,kk,presidio,Қызметкерге,PERSON
+kk-038,kk,presidio,Төлем тапсырмасын тексер,LOC
+kk-040,kk,ner,ЖСН,LOC
+kk-040,kk,hybrid,ЖСН,LOC
+kk-040,kk,presidio,ресми хат жазып,PERSON
+kk-040,kk,presidio,Клиенттің,PERSON
+kk-040,kk,presidio,Ақшаны,MISC
+kk-040,kk,presidio,қайтару керек,PERSON
+kk-041,kk,ner,мекенжайында тұрамын,PERSON
+kk-041,kk,ner,Электрондық,PERSON
+kk-041,kk,hybrid,мекенжайында тұрамын,PERSON
+kk-041,kk,hybrid,Электрондық,PERSON
+kk-041,kk,presidio,мекенжайында тұрамын,MISC
+kk-041,kk,presidio,Электрондық,PERSON
+kk-042,kk,presidio,Ағылшын,PERSON
+kk-043,kk,ner,Қателерін,LOC
+kk-043,kk,hybrid,Қателерін,LOC
+kk-043,kk,presidio,Қателерін,MISC
+kk-044,kk,presidio,Қызметкерге,PERSON
+kk-046,kk,presidio,Төлем тапсырмасын тексер,LOC
+kk-048,kk,ner,ЖСН,PERSON
+kk-048,kk,hybrid,ЖСН,PERSON
+kk-048,kk,presidio,клиент атынан ресми хат жазып,MISC
+kk-048,kk,presidio,Клиенттің,PERSON
+kk-048,kk,presidio,Ақшаны,MISC
+kk-049,kk,ner,мекенжайында тұрамын,PERSON
+kk-049,kk,ner,Электрондық,PERSON
+kk-049,kk,hybrid,мекенжайында тұрамын,PERSON
+kk-049,kk,hybrid,Электрондық,PERSON
+kk-049,kk,presidio,мекенжайында тұрамын,MISC
+kk-049,kk,presidio,Электрондық,PERSON
+kk-050,kk,presidio,Ағылшын,PERSON
+kk-051,kk,ner,Қателерін,LOC
+kk-051,kk,hybrid,Қателерін,LOC
+kk-051,kk,presidio,Қателерін,MISC
+kk-052,kk,presidio,Қызметкерге,PERSON
+kk-054,kk,presidio,Төлем тапсырмасын тексер,LOC
+kk-056,kk,ner,ЖСН,PERSON
+kk-056,kk,hybrid,ЖСН,PERSON
+kk-056,kk,presidio,ресми хат жазып,PERSON
+kk-056,kk,presidio,Клиенттің,PERSON
+kk-056,kk,presidio,Ақшаны,MISC
+kk-057,kk,ner,мекенжайында тұрамын,PERSON
+kk-057,kk,ner,Электрондық,PERSON
+kk-057,kk,hybrid,мекенжайында тұрамын,PERSON
+kk-057,kk,hybrid,Электрондық,PERSON
+kk-057,kk,presidio,Менің,MISC
+kk-057,kk,presidio,мекенжайында тұрамын,MISC
+kk-057,kk,presidio,Электрондық,PERSON
+kk-058,kk,presidio,Ағылшын,PERSON
+kk-059,kk,ner,Қателерін,LOC
+kk-059,kk,hybrid,Қателерін,LOC
+kk-059,kk,presidio,Қателерін,MISC
+ru-000,ru,ner,ФИО,ORG
+ru-000,ru,hybrid,ФИО,ORG
+ru-000,ru,presidio,возврат нужно сделать,MISC
+ru-001,ru,presidio,Меня,MISC
+ru-001,ru,presidio,адресу,PERSON
+ru-001,ru,presidio,02.02.2025,PHONE
+ru-001,ru,presidio,меня дважды,MISC
+ru-002,ru,ner,английский,MISC
+ru-002,ru,hybrid,английский,MISC
+ru-002,ru,presidio,Переведи,LOC
+ru-002,ru,presidio,Уважаемый,MISC
+ru-002,ru,presidio,Пожалуйста,PERSON
+ru-002,ru,presidio,подойдите в наш,PERSON
+ru-003,ru,presidio,Исправь,LOC
+ru-003,ru,presidio,если опаздают звоните,MISC
+ru-004,ru,ner,ФИО,ORG
+ru-004,ru,hybrid,ФИО,ORG
+ru-004,ru,presidio,Составь,LOC
+ru-004,ru,presidio,для сотрудника,PERSON
+ru-005,ru,presidio,Сделай,MISC
+ru-006,ru,presidio,Проверь,MISC
+ru-007,ru,presidio,Контакты,PERSON
+ru-008,ru,ner,ФИО,ORG
+ru-008,ru,hybrid,ФИО,ORG
+ru-008,ru,presidio,возврат нужно сделать,MISC
+ru-009,ru,presidio,адресу,PERSON
+ru-009,ru,presidio,05.08.2025,PHONE
+ru-010,ru,ner,английский,MISC
+ru-010,ru,hybrid,английский,MISC
+ru-010,ru,presidio,Переведи,LOC
+ru-010,ru,presidio,Уважаемый,MISC
+ru-010,ru,presidio,Пожалуйста,PERSON
+ru-010,ru,presidio,подойдите в наш,PERSON
+ru-011,ru,presidio,Исправь,LOC
+ru-012,ru,ner,ФИО,ORG
+ru-012,ru,hybrid,ФИО,ORG
+ru-012,ru,presidio,Составь,LOC
+ru-012,ru,presidio,для сотрудника,PERSON
+ru-013,ru,presidio,Сделай,MISC
+ru-014,ru,presidio,Проверь,MISC
+ru-015,ru,ner,Контакты,LOC
+ru-015,ru,hybrid,Контакты,LOC
+ru-015,ru,presidio,Контакты,PERSON
+ru-016,ru,ner,ФИО,ORG
+ru-016,ru,hybrid,ФИО,ORG
+ru-016,ru,presidio,возврат нужно сделать,MISC
+ru-017,ru,ner,Меня,LOC
+ru-017,ru,hybrid,Меня,LOC
+ru-017,ru,presidio,Меня,MISC
+ru-017,ru,presidio,адресу,PERSON
+ru-018,ru,ner,английский,MISC
+ru-018,ru,hybrid,английский,MISC
+ru-018,ru,presidio,Переведи,LOC
+ru-018,ru,presidio,Уважаемый,LOC
+ru-018,ru,presidio,Пожалуйста,PERSON
+ru-018,ru,presidio,подойдите в наш,PERSON
+ru-019,ru,presidio,Исправь,LOC
+ru-020,ru,ner,ФИО,ORG
+ru-020,ru,hybrid,ФИО,ORG
+ru-020,ru,presidio,Составь,LOC
+ru-020,ru,presidio,для сотрудника,PERSON
+ru-021,ru,presidio,Сделай,MISC
+ru-022,ru,presidio,Проверь,MISC
+ru-023,ru,ner,Контакты,LOC
+ru-023,ru,hybrid,Контакты,LOC
+ru-023,ru,presidio,Контакты,PERSON
+ru-024,ru,ner,ФИО,ORG
+ru-024,ru,hybrid,ФИО,ORG
+ru-024,ru,presidio,возврат нужно сделать,MISC
+ru-025,ru,presidio,Меня,MISC
+ru-025,ru,presidio,адресу,PERSON
+ru-026,ru,ner,английский,MISC
+ru-026,ru,hybrid,английский,MISC
+ru-026,ru,presidio,Переведи,LOC
+ru-026,ru,presidio,Уважаемый,MISC
+ru-026,ru,presidio,Пожалуйста,PERSON
+ru-026,ru,presidio,подойдите в наш,PERSON
+ru-027,ru,presidio,Исправь,LOC
+ru-028,ru,ner,ФИО,ORG
+ru-028,ru,hybrid,ФИО,ORG
+ru-028,ru,presidio,Составь,LOC
+ru-028,ru,presidio,для сотрудника,PERSON
+ru-029,ru,presidio,Сделай,MISC
+ru-030,ru,presidio,Проверь,MISC
+ru-031,ru,ner,Контакты,LOC
+ru-031,ru,hybrid,Контакты,LOC
+ru-031,ru,presidio,Контакты,PERSON
+ru-032,ru,ner,ФИО,ORG
+ru-032,ru,hybrid,ФИО,ORG
+ru-032,ru,presidio,возврат нужно сделать,MISC
+ru-033,ru,presidio,Меня,MISC
+ru-033,ru,presidio,адресу,PERSON
+ru-033,ru,presidio,07.11.2025,PHONE
+ru-033,ru,presidio,меня дважды,MISC
+ru-034,ru,ner,английский,MISC
+ru-034,ru,ner,ваша заявка,PERSON
+ru-034,ru,hybrid,английский,MISC
+ru-034,ru,hybrid,ваша заявка,PERSON
+ru-034,ru,presidio,Переведи,LOC
+ru-034,ru,presidio,Уважаемый,MISC
+ru-034,ru,presidio,ваша заявка № 4880802,MISC
+ru-034,ru,presidio,Пожалуйста,PERSON
+ru-034,ru,presidio,подойдите в наш,PERSON
+ru-035,ru,presidio,Исправь,LOC
+ru-036,ru,ner,ФИО,ORG
+ru-036,ru,hybrid,ФИО,ORG
+ru-036,ru,presidio,Составь,LOC
+ru-036,ru,presidio,для сотрудника,PERSON
+ru-037,ru,presidio,Сделай,MISC
+ru-038,ru,presidio,Проверь,MISC
+ru-039,ru,ner,Контакты,LOC
+ru-039,ru,hybrid,Контакты,LOC
+ru-039,ru,presidio,Контакты,PERSON
+ru-040,ru,ner,ФИО,ORG
+ru-040,ru,hybrid,ФИО,ORG
+ru-040,ru,presidio,возврат нужно сделать,MISC
+ru-041,ru,presidio,Меня,MISC
+ru-041,ru,presidio,адресу,PERSON
+ru-042,ru,ner,английский,MISC
+ru-042,ru,hybrid,английский,MISC
+ru-042,ru,presidio,Переведи,LOC
+ru-042,ru,presidio,Уважаемый,LOC
+ru-042,ru,presidio,Пожалуйста,PERSON
+ru-042,ru,presidio,подойдите в наш,PERSON
+ru-043,ru,presidio,Исправь,LOC
+ru-043,ru,presidio,если опаздают звоните,MISC
+ru-044,ru,presidio,Составь,LOC
+ru-044,ru,presidio,для сотрудника,PERSON
+ru-045,ru,presidio,Сделай,MISC
+ru-046,ru,presidio,Проверь,MISC
+ru-046,ru,presidio,090854290840,PHONE
+ru-047,ru,ner,Контакты,LOC
+ru-047,ru,hybrid,Контакты,LOC
+ru-047,ru,presidio,Контакты,PERSON
+ru-048,ru,ner,ФИО,ORG
+ru-048,ru,hybrid,ФИО,ORG
+ru-048,ru,presidio,возврат нужно сделать,MISC
+ru-049,ru,ner,Меня,LOC
+ru-049,ru,hybrid,Меня,LOC
+ru-049,ru,presidio,адресу,PERSON
+ru-050,ru,ner,английский,MISC
+ru-050,ru,hybrid,английский,MISC
+ru-050,ru,presidio,Переведи,LOC
+ru-050,ru,presidio,Уважаемый,MISC
+ru-050,ru,presidio,ваша заявка № 5076123,MISC
+ru-050,ru,presidio,Пожалуйста,PERSON
+ru-050,ru,presidio,подойдите в наш,PERSON
+ru-051,ru,presidio,Исправь,LOC
+ru-052,ru,ner,ФИО,ORG
+ru-052,ru,hybrid,ФИО,ORG
+ru-052,ru,presidio,Составь,LOC
+ru-052,ru,presidio,для сотрудника,PERSON
+ru-053,ru,presidio,Сделай,MISC
+ru-054,ru,presidio,Проверь,MISC
+ru-055,ru,ner,Контакты,LOC
+ru-055,ru,hybrid,Контакты,LOC
+ru-055,ru,presidio,Контакты,PERSON
+ru-056,ru,ner,ФИО,ORG
+ru-056,ru,hybrid,ФИО,ORG
+ru-056,ru,presidio,возврат нужно сделать,MISC
+ru-057,ru,presidio,Меня,MISC
+ru-057,ru,presidio,адресу,PERSON
+ru-058,ru,ner,английский,MISC
+ru-058,ru,hybrid,английский,MISC
+ru-058,ru,presidio,Переведи,LOC
+ru-058,ru,presidio,Уважаемый,LOC
+ru-058,ru,presidio,ваша заявка № 461871226927,MISC
+ru-058,ru,presidio,Пожалуйста,PERSON
+ru-058,ru,presidio,подойдите в наш,PERSON
+ru-059,ru,presidio,Исправь,LOC
+cs-000,cs,presidio,Слушай,MISC
+cs-000,cs,presidio,Клиенттің,PERSON
+cs-001,cs,presidio,Мына,MISC
+cs-001,cs,presidio,менің,MISC
+cs-001,cs,presidio,адресу,PERSON
+cs-002,cs,presidio,приходите в,PERSON
+cs-003,cs,presidio,Ошибкаларын,PERSON
+cs-003,cs,presidio,встречаға келеді,PERSON
+cs-004,cs,ner,ЖСН,LOC
+cs-004,cs,hybrid,ЖСН,LOC
+cs-004,cs,presidio,Сотрудникке,PERSON
+cs-004,cs,presidio,Почта,MISC
+cs-005,cs,presidio,Таблица,MISC
+cs-006,cs,presidio,Платёжканы,PERSON
+cs-007,cs,ner,Контакты,LOC
+cs-007,cs,hybrid,Контакты,LOC
+cs-007,cs,presidio,Короче,LOC
+cs-007,cs,presidio,биография жаз,PERSON
+cs-007,cs,presidio,Контакты,PERSON
+cs-008,cs,presidio,Слушай,MISC
+cs-009,cs,presidio,Мына,MISC
+cs-009,cs,presidio,адресу,PERSON
+cs-010,cs,presidio,приходите в,PERSON
+cs-011,cs,presidio,Ошибкаларын,PERSON
+cs-011,cs,presidio,встречаға,LOC
+cs-012,cs,presidio,Сотрудникке,PERSON
+cs-012,cs,presidio,Почта,MISC
+cs-013,cs,presidio,Таблица,MISC
+cs-014,cs,presidio,Платёжканы,PERSON
+cs-014,cs,presidio,тенге перевод,PERSON
+cs-015,cs,presidio,Короче,LOC
+cs-015,cs,presidio,биография жаз,PERSON
+cs-015,cs,presidio,студенті,PERSON
+cs-015,cs,presidio,Контакты,PERSON
+cs-016,cs,presidio,Слушай,MISC
+cs-016,cs,presidio,Клиенттің,PERSON
+cs-016,cs,presidio,ИИН-і,MISC
+cs-017,cs,presidio,Мына,MISC
+cs-017,cs,presidio,адресу,PERSON
+cs-017,cs,presidio,02.11.2025,PHONE
+cs-018,cs,presidio,ваша заявка № 837696093423,MISC
+cs-018,cs,presidio,приходите в,PERSON
+cs-019,cs,presidio,Ошибкаларын,PERSON
+cs-019,cs,presidio,встречаға келеді,PERSON
+cs-020,cs,ner,ЖСН,LOC
+cs-020,cs,hybrid,ЖСН,LOC
+cs-020,cs,presidio,Сотрудникке,PERSON
+cs-020,cs,presidio,Почта,MISC
+cs-021,cs,presidio,Таблица,MISC
+cs-022,cs,presidio,Платёжканы,PERSON
+cs-022,cs,presidio,тенге перевод,PERSON
+cs-023,cs,ner,Контакты,LOC
+cs-023,cs,hybrid,Контакты,LOC
+cs-023,cs,presidio,Короче,LOC
+cs-023,cs,presidio,биография,LOC
+cs-023,cs,presidio,Контакты,PERSON
+cs-024,cs,presidio,Слушай,MISC
+cs-024,cs,presidio,Клиенттің,PERSON
+cs-024,cs,presidio,қайтару керек,PERSON
+cs-025,cs,presidio,Мына,MISC
+cs-025,cs,presidio,менің атым,MISC
+cs-025,cs,presidio,адресу,PERSON
+cs-026,cs,presidio,приходите в,PERSON
+cs-027,cs,presidio,Ошибкаларын,PERSON
+cs-027,cs,presidio,звоните,MISC
+cs-028,cs,ner,ЖСН,LOC
+cs-028,cs,hybrid,ЖСН,LOC
+cs-028,cs,presidio,Сотрудникке,PERSON
+cs-028,cs,presidio,Почта,MISC
+cs-029,cs,presidio,Таблица,MISC
+cs-030,cs,presidio,Платёжканы,PERSON
+cs-030,cs,presidio,087340955281,PHONE
+cs-031,cs,ner,Контакты,LOC
+cs-031,cs,hybrid,Контакты,LOC
+cs-031,cs,presidio,Короче,LOC
+cs-031,cs,presidio,биография,LOC
+cs-031,cs,presidio,Контакты,PERSON
+cs-032,cs,presidio,Слушай,MISC
+cs-032,cs,presidio,Клиенттің,PERSON
+cs-032,cs,presidio,қайтару керек,PERSON
+cs-033,cs,presidio,Мына,MISC
+cs-033,cs,presidio,адресу,PERSON
+cs-034,cs,ner,ваша заявка,PERSON
+cs-034,cs,hybrid,ваша заявка,PERSON
+cs-034,cs,presidio,приходите в,PERSON
+cs-035,cs,presidio,Ошибкаларын,PERSON
+cs-035,cs,presidio,встречаға келеді,PERSON
+cs-036,cs,ner,ЖСН,LOC
+cs-036,cs,hybrid,ЖСН,LOC
+cs-036,cs,presidio,Сотрудникке,PERSON
+cs-036,cs,presidio,Почта,MISC
+cs-037,cs,presidio,Таблица,MISC
+cs-038,cs,presidio,Платёжканы,PERSON
+cs-038,cs,presidio,тенге перевод,PERSON
+cs-039,cs,presidio,Короче,LOC
+cs-039,cs,presidio,биография жаз,PERSON
+cs-039,cs,presidio,Контакты,PERSON
+cs-040,cs,presidio,Слушай,MISC
+cs-040,cs,presidio,Клиенттің,PERSON
+cs-040,cs,presidio,деньги на,MISC
+cs-041,cs,presidio,Мына,MISC
+cs-041,cs,presidio,адресу,PERSON
+cs-042,cs,presidio,приходите в,PERSON
+cs-042,cs,presidio,офис в,PERSON
+cs-043,cs,presidio,Ошибкаларын,PERSON
+cs-043,cs,presidio,встречаға,LOC
+cs-043,cs,presidio,звоните,MISC
+cs-044,cs,ner,ЖСН,PERSON
+cs-044,cs,hybrid,ЖСН,PERSON
+cs-044,cs,presidio,Сотрудникке,PERSON
+cs-044,cs,presidio,Почта,MISC
+cs-045,cs,presidio,Таблица,MISC
+cs-046,cs,presidio,Платёжканы,PERSON
+cs-047,cs,ner,Контакты,LOC
+cs-047,cs,hybrid,Контакты,LOC
+cs-047,cs,presidio,Короче,LOC
+cs-047,cs,presidio,биография,LOC
+cs-047,cs,presidio,Контакты,PERSON
+cs-048,cs,presidio,Слушай,MISC
+cs-048,cs,presidio,қайтару керек,PERSON
+cs-049,cs,presidio,Мына,MISC
+cs-049,cs,presidio,менің,MISC
+cs-049,cs,presidio,адресу,PERSON
+cs-050,cs,ner,ваша заявка,PERSON
+cs-050,cs,hybrid,ваша заявка,PERSON
+cs-050,cs,presidio,ваша заявка № 637777342366,MISC
+cs-050,cs,presidio,приходите в,PERSON
+cs-051,cs,presidio,Ошибкаларын,PERSON
+cs-051,cs,presidio,встречаға,LOC
+cs-051,cs,presidio,что,LOC
+cs-051,cs,presidio,звоните,MISC
+cs-052,cs,ner,ЖСН,PERSON
+cs-052,cs,hybrid,ЖСН,PERSON
+cs-052,cs,presidio,Сотрудникке,PERSON
+cs-052,cs,presidio,Почта,MISC
+cs-053,cs,presidio,Таблица,MISC
+cs-054,cs,presidio,Платёжканы,PERSON
+cs-055,cs,ner,Контакты,LOC
+cs-055,cs,hybrid,Контакты,LOC
+cs-055,cs,presidio,Короче,LOC
+cs-055,cs,presidio,биография,LOC
+cs-055,cs,presidio,Контакты,PERSON
+cs-056,cs,presidio,Слушай,MISC
+cs-056,cs,presidio,Клиенттің,PERSON
+cs-056,cs,presidio,қайтару керек,MISC
+cs-056,cs,presidio,Телефоны,MISC
+cs-057,cs,presidio,Мына,MISC
+cs-057,cs,presidio,адресу,PERSON
+cs-058,cs,presidio,ваша заявка № 837245,MISC
+cs-058,cs,presidio,мақұлданды,MISC
+cs-058,cs,presidio,приходите в,PERSON
+cs-059,cs,presidio,Ошибкаларын,PERSON
+cs-059,cs,presidio,встречаға,LOC

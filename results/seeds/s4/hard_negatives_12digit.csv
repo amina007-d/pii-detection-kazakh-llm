@@ -1,0 +1,7 @@
+pipeline,size,sum
+hybrid,37,5
+hybrid_kaznerd,37,0
+ner,37,5
+ner_kaznerd,37,0
+presidio,37,11
+rule,37,0

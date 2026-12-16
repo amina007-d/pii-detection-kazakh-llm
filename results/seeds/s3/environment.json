@@ -1,0 +1,38 @@
+{
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "cpu_count": 16,
+  "spacy": "3.8.16",
+  "detectors": {
+    "rule": "RuleDetector",
+    "ner": "xx_ent_wiki_sm",
+    "hybrid": "HybridDetector",
+    "ner_kaznerd": "yeshpanovrustem/xlm-roberta-large-ner-kazakh",
+    "hybrid_kaznerd": "HybridDetector",
+    "presidio": "presidio+en_core_web_lg"
+  },
+  "spacy_ner_model_version": "3.8.0",
+  "hf_labels_dropped": {
+    "ner_kaznerd": {
+      "MISCELLANEOUS": 696,
+      "DATE": 314,
+      "MONEY": 226,
+      "LANGUAGE": 138,
+      "CARDINAL": 544,
+      "PRODUCT": 196,
+      "POSITION": 42
+    }
+  },
+  "presidio_threshold": 0.4,
+  "numpy": "2.4.6",
+  "scipy": "1.18.1",
+  "pandas": "3.0.5",
+  "runs": 1,
+  "n_prompts": 240,
+  "n_gold": 988,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "transformers": "5.23.0",
+  "torch": "2.14.1+cu126"
+}
