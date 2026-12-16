@@ -1,0 +1,9 @@
+pipeline,size,sum
+hybrid,26,4
+hybrid_kaznerd,26,4
+hybrid_wikineural,26,0
+ner,26,4
+ner_kaznerd,26,4
+ner_wikineural,26,0
+presidio,26,9
+rule,26,0

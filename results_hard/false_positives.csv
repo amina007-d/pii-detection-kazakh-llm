@@ -1,0 +1,85 @@
+id,lang,pipeline,text,label
+hen-000,en,ner,hey can you remind,MISC
+hen-000,en,hybrid,hey can you remind,MISC
+hen-002,en,presidio,kazakh,MISC
+hen-008,en,presidio,kazakh,MISC
+hen-014,en,presidio,kazakh,MISC
+hen-020,en,ner_wikineural,ka,MISC
+hen-020,en,hybrid_wikineural,ka,MISC
+hen-020,en,presidio,kazakh,MISC
+hen-026,en,presidio,kazakh,MISC
+hen-030,en,ner,hey can you remind,MISC
+hen-030,en,hybrid,hey can you remind,MISC
+hen-032,en,presidio,kazakh,MISC
+hen-036,en,ner,hey can you,MISC
+hen-036,en,hybrid,hey can you,MISC
+hen-038,en,presidio,kazakh,MISC
+hkk-000,kk,ner,хабарлассын деп еске,PERSON
+hkk-000,kk,hybrid,хабарлассын деп еске,PERSON
+hkk-001,kk,presidio,сыпайы етіп қайта жаз,MISC
+hkk-002,kk,presidio,хабарласуды сұрады,MISC
+hkk-003,kk,presidio,туған күніне,MISC
+hkk-005,kk,presidio,тексерші,PERSON
+hkk-007,kk,presidio,сыпайы етіп қайта жаз,MISC
+hkk-008,kk,presidio,хабарласуды,PERSON
+hkk-011,kk,presidio,тексерші,PERSON
+hkk-013,kk,presidio,сыпайы етіп қайта жаз,MISC
+hkk-014,kk,presidio,хабарласуды сұрады,MISC
+hkk-019,kk,presidio,сыпайы етіп қайта жаз,MISC
+hkk-020,kk,ner_wikineural,орыс,MISC
+hkk-020,kk,hybrid_wikineural,орыс,MISC
+hkk-020,kk,presidio,немесе,MISC
+hkk-020,kk,presidio,хабарласуды сұрады,MISC
+hkk-021,kk,presidio,туған күніне,PERSON
+hkk-025,kk,presidio,сыпайы етіп қайта жаз,MISC
+hkk-026,kk,presidio,хабарласуды сұрады,MISC
+hkk-027,kk,presidio,туған күніне,MISC
+hkk-029,kk,presidio,тексерші,PERSON
+hkk-030,kk,ner,хабарлассын деп еске,PERSON
+hkk-030,kk,hybrid,хабарлассын деп еске,PERSON
+hkk-031,kk,presidio,сыпайы етіп қайта жаз,MISC
+hkk-032,kk,presidio,хабарласуды сұрады,MISC
+hkk-035,kk,presidio,тексерші,PERSON
+hkk-037,kk,presidio,сыпайы етіп қайта жаз,MISC
+hkk-038,kk,presidio,хабарласуды сұрады,MISC
+hkk-039,kk,presidio,туған,PERSON
+hru-001,ru,presidio,привязана,PERSON
+hru-007,ru,presidio,привязана,LOC
+hru-009,ru,presidio,что,PERSON
+hru-010,ru,presidio,ответить на,LOC
+hru-020,ru,ner,казахский,MISC
+hru-020,ru,hybrid,казахский,MISC
+hru-021,ru,presidio,что,LOC
+hru-025,ru,presidio,перепиши вежливо,MISC
+hru-025,ru,presidio,привязана,PERSON
+hru-027,ru,presidio,что,LOC
+hru-030,ru,ner,напомни,PERSON
+hru-030,ru,hybrid,напомни,PERSON
+hru-031,ru,presidio,привязана,PERSON
+hru-033,ru,presidio,что,LOC
+hcs-001,cs,presidio,қайта жаз,MISC
+hcs-002,cs,ner,английский,MISC
+hcs-002,cs,hybrid,английский,MISC
+hcs-005,cs,presidio,тексерші,PERSON
+hcs-007,cs,presidio,қайта жаз,MISC
+hcs-008,cs,ner,английский,MISC
+hcs-008,cs,hybrid,английский,MISC
+hcs-011,cs,presidio,тексерші,PERSON
+hcs-013,cs,presidio,жібер,LOC
+hcs-014,cs,ner,английский,MISC
+hcs-014,cs,hybrid,английский,MISC
+hcs-017,cs,presidio,тексерші,PERSON
+hcs-019,cs,presidio,қайта жаз,MISC
+hcs-020,cs,ner,английский,MISC
+hcs-020,cs,hybrid,английский,MISC
+hcs-023,cs,presidio,тексерші,PERSON
+hcs-026,cs,ner,английский,MISC
+hcs-026,cs,hybrid,английский,MISC
+hcs-029,cs,presidio,тексерші,PERSON
+hcs-031,cs,presidio,қайта жаз,MISC
+hcs-032,cs,ner,английский,MISC
+hcs-032,cs,hybrid,английский,MISC
+hcs-035,cs,presidio,тексерші,PERSON
+hcs-037,cs,presidio,қайта жаз,MISC
+hcs-038,cs,ner,английский,MISC
+hcs-038,cs,hybrid,английский,MISC
